@@ -1,0 +1,11 @@
+../Core/Src/cpu_core.c:190:7:CPU_Init	1
+../Core/Src/cpu_core.c:231:7:CPU_SW_Exception	1
+../Core/Src/cpu_core.c:1108:11:CPU_CntLeadZeros08	1
+../Core/Src/cpu_core.c:1168:11:CPU_CntLeadZeros16	1
+../Core/Src/cpu_core.c:1234:11:CPU_CntLeadZeros32	1
+../Core/Src/cpu_core.c:1314:11:CPU_CntLeadZeros64	8
+../Core/Src/cpu_core.c:1583:11:CPU_CntTrailZeros08	2
+../Core/Src/cpu_core.c:1682:11:CPU_CntTrailZeros16	2
+../Core/Src/cpu_core.c:1781:11:CPU_CntTrailZeros32	2
+../Core/Src/cpu_core.c:1880:11:CPU_CntTrailZeros64	2
+../Core/Src/cpu_core.c:1927:13:CPU_PopCnt32	1

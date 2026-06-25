@@ -1,0 +1,4 @@
+../Core/Src/lib_math.c:136:7:Math_Init	1
+../Core/Src/lib_math.c:164:7:Math_RandSetSeed	1
+../Core/Src/lib_math.c:204:11:Math_Rand	1
+../Core/Src/lib_math.c:261:11:Math_RandSeed	1

@@ -1,0 +1,8 @@
+../Core/Src/mb_os.c:139:7:MB_OS_Init	8	static
+../Core/Src/mb_os.c:164:15:MB_OS_InitSlave	8	static
+../Core/Src/mb_os.c:189:7:MB_OS_Exit	4	static
+../Core/Src/mb_os.c:213:7:MB_OS_RxSignal	16	static
+../Core/Src/mb_os.c:242:7:MB_OS_RxTask	16	static
+../Core/Src/mb_os.c:335:15:MB_OS_Q_Create	24	static
+../Core/Src/mb_os.c:368:21:MB_OS_Q_Post	32	static
+../Core/Src/mb_os.c:418:21:MB_OS_Q_Pend	32	static

@@ -1,0 +1,17 @@
+../Core/Src/mb_bsp.c:67:7:ISR_LogChar	2
+../Core/Src/mb_bsp.c:74:7:ISR_LogStr	3
+../Core/Src/mb_bsp.c:81:7:ISR_LogHex	1
+../Core/Src/mb_bsp.c:118:29:MB_GetHandle	3
+../Core/Src/mb_bsp.c:139:7:MB_CommExit	2
+../Core/Src/mb_bsp.c:176:7:MB_CommPortCfg	9
+../Core/Src/mb_bsp.c:323:7:MB_CommRxIntDis	2
+../Core/Src/mb_bsp.c:344:7:MB_CommRxIntEn	2
+../Core/Src/mb_bsp.c:369:7:MB_CommRxTxISR_Handler	8
+../Core/Src/mb_bsp.c:428:7:USART3_IRQHandler	1
+../Core/Src/mb_bsp.c:457:7:MB_CommTx1	2
+../Core/Src/mb_bsp.c:476:7:MB_CommTxIntDis	2
+../Core/Src/mb_bsp.c:498:7:MB_CommTxIntEn	2
+../Core/Src/mb_bsp.c:524:7:MB_RTU_TmrInit	2
+../Core/Src/mb_bsp.c:584:7:MB_RTU_TmrExit	1
+../Core/Src/mb_bsp.c:614:6:MB_RTU_TmrISR_Handler	2
+../Core/Src/mb_bsp.c:628:7:TIM2_IRQHandler	1

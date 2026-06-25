@@ -1,0 +1,5 @@
+../Core/Src/mbs_core.c:231:15:MBS_ErrRespSet	16	static
+../Core/Src/mbs_core.c:264:14:MBS_FCxx_Handler	24	static
+../Core/Src/mbs_core.c:622:22:MBS_FC03_HoldingRegRd	32	static
+../Core/Src/mbs_core.c:1758:7:MBS_RxTask	16	static
+../Core/Src/mbs_core.c:1853:15:MBS_RTU_Task	24	static

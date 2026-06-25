@@ -1,0 +1,2 @@
+../Core/Src/mb_util.c:280:13:MB_RTU_RxCalcCRC	4
+../Core/Src/mb_util.c:329:13:MB_RTU_TxCalcCRC	4
